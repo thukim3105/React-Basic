@@ -1,7 +1,30 @@
 .App {
   text-align: center;
+  background-color:#ffdfb5;
+  padding: 0;
 }
 
+.block1 {
+  background-color: black;
+  height: 30vh;
+  border-right: 25px solid #ffdfb5;
+}
+
+.block2 {
+  background-color: black;
+  height: 30vh;
+  border-left: 25px solid #ffdfb5;
+}
+
+.box {
+  background-color: black;
+  height: 20px;
+}
+
+.main {
+  background-color: black;
+  height: 60vh;
+}
 .App-logo {
   height: 40vmin;
   pointer-events: none;
