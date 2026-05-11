@@ -7,6 +7,7 @@ import Modal from "./pages/Modal";
 import Carousel from "./pages/Carousel";
 import Form from "./pages/Form";
 import DemoRB from "./pages/DemoRB";
+import PropsState from "./pages/PropsState";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
           <Link className="nav-link" to="/carousel">Carousel</Link>
           <Link className="nav-link" to="/form">Form</Link>
           <Link className="nav-link" to="/demo-rb">Demo RB</Link>
+          <Link className="nav-link" to="/props-state">Props and State</Link>
         </div>
       </nav>
       <Routes>
@@ -28,6 +30,7 @@ function App() {
         <Route path="/carousel" element={<Carousel />} />
         <Route path="/form" element={<Form />} />
         <Route path="/demo-rb" element={<DemoRB />} />
+        <Route path="/props-state" element={<PropsState />} />
       </Routes>
     </div>
   );

@@ -3,7 +3,10 @@ import Button from 'react-bootstrap/Button';
 
 function DemoRB() {
   return (
-    <Button variant="primary">Primary</Button>
+    <div>
+      <Button variant="primary">Primary</Button>
+      
+    </div>
   )
 }
 

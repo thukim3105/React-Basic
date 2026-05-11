@@ -13,6 +13,14 @@ function Form() {
                     </div>
                 </div>
                 <div class="mb-3">
+                    <label for="inputEmail" class="form-label">Email:</label>
+                    <input type="email" id="inputEmail" class="form-control w-50" aria-describedby="emailHelpBlock" required />
+                    <div id="emailHelpBlock" class="form-text">
+                        Enter your email.
+                    </div>
+                    
+                </div>
+                <div class="mb-3">
                     <label for="inputAddress" class="form-label">Address:</label>
                     <input type="text" id="inputAddress" class="form-control w-50" aria-describedby="addressHelpBlock" required />
                     <div id="addressHelpBlock" class="form-text">
